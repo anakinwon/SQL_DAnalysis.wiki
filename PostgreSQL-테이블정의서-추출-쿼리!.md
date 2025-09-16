@@ -1,7 +1,4 @@
-`Welcome to the SQL_DAnalysis wiki!
-
-
-
+```
 WITH pk_cols AS (
     SELECT
         tc.table_schema,
@@ -59,6 +56,4 @@ WHERE a.attnum > 0
   AND c.relkind = 'r'  -- 일반 테이블만
   AND n.nspname in ('ga','nw')   -- 🔹 특정 스키마만 조회
 ORDER BY n.nspname, c.relname, a.attnum;
-
-
-`
+```
